@@ -1,0 +1,11 @@
+<p align="center">
+  <img width="500" src="https://raw.githubusercontent.com/piface314/ygo-fabrica/master/docs/logo.png" alt="YGOFabrica logo">
+</p>
+
+***
+
+Welcome to the YGOFabrica Wiki! YGOFabrica is an open source command line tool written in Lua, using LuaJIT, to help Yu-Gi-Oh! card makers for the [EDOPro](https://github.com/edo9300/edopro/) game. It helps the process of managing extension packs: copying files to the game folder, adding cards to the extension database, generating card pics, etc.
+
+The name of the project is based on the initials of Yu-Gi-Oh! plus the Portuguese word for factory, _fábrica_, pronounced "FAH-bree-kah". From Brazil, with love :green_heart:.
+
+Also, the generation of card pics was only made possible thanks to icycatelf, an artist at DeviantArt that published their [templates](https://www.deviantart.com/icycatelf/art/YGO-Series-10-Master-PSD-676448168) for the card proxies.
