@@ -19,9 +19,9 @@ In order to build YGOFabrica for Windows, follow these steps:
     - Add `luarocks.exe` to your `PATH`.
 4. Install zlib. [Guide](https://stackoverflow.com/questions/60140305/how-to-install-lua-zlib-with-luarocks-on-windows).
 5. Download YGOFabrica source code from the [latest release](https://github.com/piface314/ygo-fabrica/releases).
-6. Extract anywhere and open any command prompt (VS terminal or just `cmd.exe`) in that folder.
+6. Extract anywhere and open VS terminal in that folder.
 7. Run:
 ```
-$ luajit make.lua build
+> luajit make.lua build
 ```
 8. If no errors happened in any of these steps, you're done! Now, you should proceed to the [[installation instructions|Windows Install]].
