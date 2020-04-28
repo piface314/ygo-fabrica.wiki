@@ -19,10 +19,17 @@ $ sudo make install
 ```
 $ sudo apt install zlib1g zlib1g-dev
 ```
-4. Download YGOFabrica source code from the latest [release](https://github.com/piface314/ygo-fabrica/releases).
-5. Extract anywhere and open your terminal in that folder.
-6. Run:
+4. Install libvips. (This is a shortened version of these [instructions](https://github.com/libvips/libvips#building-libvips-from-a-source-tarball))
+    - Download the latest [libvips release](https://github.com/libvips/libvips/releases), choosing the `.tar.gz` package.
+    - Extract anywhere, and open your terminal in that folder.
+    - Run:
+```
+$ ./configure && make && sudo make install
+```
+5. Download YGOFabrica source code from the latest [release](https://github.com/piface314/ygo-fabrica/releases).
+6. Extract anywhere and open your terminal in that folder.
+7. Run:
 ```
 $ luajit make.lua build
 ```
-7. If no errors happened in any of these steps, you're done! Now, you should proceed to the [[installation instructions|Linux Install]].
+8. If no errors happened in any of these steps, you're done! Now, you should proceed to the [[installation instructions|Linux Install]].
