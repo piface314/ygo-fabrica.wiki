@@ -10,3 +10,5 @@ Welcome to the YGOFabrica Wiki! YGOFabrica is an open source command line tool w
 The name of the project is based on the initials of Yu-Gi-Oh! plus the Portuguese word for factory, _fábrica_, pronounced "FAH-bree-kah". From Brazil, with love :green_heart:.
 
 Also, the generation of card pics was only made possible thanks to icycatelf, an artist at DeviantArt that published their [templates](https://www.deviantart.com/icycatelf/art/YGO-Series-10-Master-PSD-676448168) for the card proxies.
+***
+**Do you want to try out YGOFabrica right now?** Head over to the [[installation instructions|Install]]!
