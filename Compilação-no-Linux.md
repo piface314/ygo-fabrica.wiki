@@ -6,7 +6,7 @@ Para compilar a YGOFabrica para Linux, siga esses passos:
 ```
 $ make && sudo make install
 ```
-2. Instale o LuaRocks. (Está é uma versão resumida dessas [instruções](https://github.com/luarocks/luarocks/wiki/Installation-instructions-for-Unix))
+2. Instale o LuaRocks. (Esta é uma versão resumida dessas [instruções](https://github.com/luarocks/luarocks/wiki/Installation-instructions-for-Unix))
     - Baixe a última [release do LuaRocks](http://luarocks.github.io/luarocks/releases/), escolhendo o pacote `.tar.gz`.
     - Extraia onde quiser, e abra o terminal na pasta extaída.
     - Execute os seguintes comandos:
@@ -19,10 +19,17 @@ $ sudo make install
 ```
 $ sudo apt install zlib1g zlib1g-dev
 ```
-4. Baixe o código-fonte da YGOFabrica na última [release](https://github.com/piface314/ygo-fabrica/releases).
-5. Extraia onde quiser e abra o terminal na pasta extraída.
-6. Execute:
+4. Instale o libvips. (Esta é uma versão resumida dessas [instruções](https://github.com/libvips/libvips#building-libvips-from-a-source-tarball))
+    - Baixe a última [release do libvips](https://github.com/libvips/libvips/releases), escolhendo o pacote `.tar.gz`.
+    - Extraia onde quiser, e abra o terminal na pasta extaída.
+    - Execute:
+```
+$ ./configure && make && sudo make install
+```
+5. Baixe o código-fonte da YGOFabrica na última [release](https://github.com/piface314/ygo-fabrica/releases).
+6. Extraia onde quiser e abra o terminal na pasta extraída.
+7. Execute:
 ```
 $ luajit make.lua build
 ```
-7. Se nenhum erro tiver ocorrido em algum dos passos, tudo certo! Agora, você deve prosseguir para as [[instruções de instalação|Instalação no Linux]].
+8. Se nenhum erro tiver ocorrido em algum dos passos, tudo certo! Agora, você deve prosseguir para as [[instruções de instalação|Instalação no Linux]].
