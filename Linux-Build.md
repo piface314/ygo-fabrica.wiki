@@ -15,11 +15,11 @@ $ ./configure --lua-version=5.1
 $ make
 $ sudo make install
 ```
-3. Install zlib. This can be done [manually](https://www.zlib.net/), but you can probably find it in your distro package manager. E.g., using apt:
+3. Install zlib. This can be done [manually](https://www.zlib.net/), but you can probably find it in your distro package manager. E.g., using `apt`:
 ```
 $ sudo apt install zlib1g zlib1g-dev
 ```
-4. Download YGOFabrica source code from the [latest release](https://github.com/piface314/ygo-fabrica/releases).
+4. Download YGOFabrica source code from the latest [release](https://github.com/piface314/ygo-fabrica/releases).
 5. Extract anywhere and open your terminal in that folder.
 6. Run:
 ```
