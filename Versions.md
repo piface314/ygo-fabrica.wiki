@@ -1,0 +1,11 @@
+Here you can quickly find links to each YGOFabrica version. For a detailed history of changes in the project, check the [CHANGELOG](https://github.com/piface314/ygo-fabrica/blob/master/CHANGELOG.md).
+
+YGOFabrica adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html), and each major or minor version is assigned a name, which doesn't mean anything in particular. Those names are a combination of a Yu-Gi-Oh! related word plus an adjective, both in Portuguese and with the same initial letters.
+
+| Version Number | Version Name    | Release Date |
+| -------------- | --------------- | ------------ |
+| 2.0.0          | Barian Babélico | TBA          |
+| 1.0.1          |                 | TBA          | 
+| [1.0.0]        | Artefato Astral | 2019-02-12   |
+
+[1.0.0]: https://github.com/piface314/ygo-fabrica/releases/tag/v1.0.0
