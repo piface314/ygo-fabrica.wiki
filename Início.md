@@ -11,3 +11,5 @@ O nome do projeto vem da junção das iniciais de Yu-Gi-Oh! com a nossa palavra 
 Além disso, a geração automática das imagens das cartas só foi possível graças ao/à icycatelf, um(a) artista no DeviantArt que publicou seus [templates](https://www.deviantart.com/icycatelf/art/YGO-Series-10-Master-PSD-676448168) de cartas.
 ***
 **Quer experimentar a YGOFabrica agora?** Vá para as [[instruções de instalação|Instalar]]!
+
+**Instalou a YGOFabrica e não sabe o que fazer?** Vá para as [[instruções de uso|Uso]]!
