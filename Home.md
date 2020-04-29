@@ -12,3 +12,5 @@ The name of the project is based on the initials of Yu-Gi-Oh! plus the Portugues
 Also, the generation of card pics was only made possible thanks to icycatelf, an artist at DeviantArt that published their [templates](https://www.deviantart.com/icycatelf/art/YGO-Series-10-Master-PSD-676448168) for the card proxies.
 ***
 **Do you want to try out YGOFabrica right now?** Head over to the [[installation instructions|Install]]!
+
+**Have you installed YGOFabrica and don't know what to do?** Head over to [[usage instructions|Usage]]!
