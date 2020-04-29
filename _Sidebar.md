@@ -1,5 +1,6 @@
 ## YGOFabrica
 - [[Home]]
+- [[Versions]]
 - [[Build]]
     - [[Linux Build]]
     - [[Windows Build]]
@@ -21,6 +22,7 @@
 ***
 ### YGOFabrica em pt-BR
 - [[Início]]
+- [[Versões]]
 - [[Compilar]]
     - [[Compilação no Linux]]
     - [[Compilação no Windows]]
