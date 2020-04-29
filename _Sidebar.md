@@ -30,7 +30,7 @@
 - [[Uso]]
     - [[Criando um projeto]]
     - [[Configurações]]
-        - [[Mexendo com TOML]]
+        - [[Editando TOML]]
     - [[Sincronizando com o jogo]]
     - [[Exportando projetos]]
     - [[Generando imagens de cartas]]
