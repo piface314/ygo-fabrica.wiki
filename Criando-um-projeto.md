@@ -22,5 +22,3 @@ Agora, você deve dar um `cd` dentro do seu projeto para usar os outros comandos
 ```
 $ cd <nome-do-projeto>
 ```
-
-> Nota: `<nome-do-projeto>` na verdade é um caminho, então você pode usar caminhos relativos ou absolutos.
