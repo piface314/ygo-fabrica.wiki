@@ -22,5 +22,3 @@ Now, you should `cd` into your project to use other commands, since they only wo
 ```
 $ cd <project-name>
 ```
-
-> Note: `<project-name>` is actually a path, so you can use relative paths or absolute paths.
