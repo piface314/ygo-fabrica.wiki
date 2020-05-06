@@ -35,10 +35,14 @@ In order to build YGOFabrica for Windows, follow these steps:
 > msbuild /p:Configuration=Release INSTALL.vcxproj
 > copy "C:\external\lib\zlibstatic.lib" "C:\external\zlib.lib"
 ```
-5. Download YGOFabrica source code from the [latest release](https://github.com/piface314/ygo-fabrica/releases).
-6. Extract anywhere and open VS terminal in that folder.
-7. Run:
+5. Install libvips.
+    - Download the latest [libvips release](https://github.com/libvips/libvips/releases/), choosing the package that matches this pattern: `vips-dev-w64-web-x.y.z.zip`, where `x.y.z` is the latest version number.
+    - Extract the downloaded file anywhere. You could extract to `C:\Program Files\vips`, like the previously installed software, but it's up to you.
+    - Add the `bin` subfolder to your `PATH`. E.g., if you extracted the contents of the downloaded file to `C:\Program Files\vips`, you should add `C:\Program Files\vips\bin` to your `PATH`.
+6. Download YGOFabrica source code from the [latest release](https://github.com/piface314/ygo-fabrica/releases).
+7. Extract anywhere and open VS terminal in that folder.
+8. Run:
 ```
 > luajit make.lua build
 ```
-8. If no errors happened in any of these steps, you're done! Now, you should proceed to the [[installation instructions|Windows Install]].
+9. If no errors happened in any of these steps, you're done! Now, you should proceed to the [[installation instructions|Windows Install]].
