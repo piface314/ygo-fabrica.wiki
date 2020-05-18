@@ -5,7 +5,9 @@ YGOFabrica adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 | Version Number | Version Name    | Release Date |
 | -------------- | --------------- | ------------ |
 | 2.0.0          | Barian Babélico | TBA          |
-| 1.0.1          |                 | TBA          | 
+| 1.0.2          |                 | TBA          |
+| [1.0.1]        |                 | 2020-05-08   | 
 | [1.0.0]        | Artefato Astral | 2019-02-12   |
 
+[1.0.1]: https://github.com/piface314/ygo-fabrica/releases/tag/v1.0.1
 [1.0.0]: https://github.com/piface314/ygo-fabrica/releases/tag/v1.0.0
