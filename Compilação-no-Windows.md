@@ -44,4 +44,4 @@ Para compilar a YGOFabrica para Windows, siga esses passos:
 ```
 > luajit make.lua build
 ```
-9. Se nenhum erro tiver ocorrido em algum dos passos, tudo certo! Agora, você deve prosseguir para as [[instruções de instalação|Instalação no Windows]].
+9. Se nenhum erro tiver ocorrido em algum dos passos, tudo certo! Agora, você deve prosseguir para as [[instruções de instalação|Instalar]].
