@@ -32,4 +32,4 @@ $ ./configure && make && sudo make install
 ```
 $ luajit make.lua build
 ```
-8. If no errors happened in any of these steps, you're done! Now, you should proceed to the [[installation instructions|Linux Install]].
+8. If no errors happened in any of these steps, you're done! Now, you should proceed to the [[installation instructions|Install]].
