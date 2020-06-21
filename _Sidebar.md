@@ -25,8 +25,6 @@
     - [[Compilação no Linux]]
     - [[Compilação no Windows]]
 - [[Instalar]]
-    - [[Instalação no Linux]]
-    - [[Instalação no Windows]]
 - [[Uso]]
     - [[Criando um projeto]]
     - [[Configurações]]
