@@ -1,0 +1,34 @@
+## Fonts
+
+YGOFabrica uses some font files to generate card pics from a card database. However, the official fonts may not be free, and thus cannot be published in a repository. If you're already on EDOPro Discord server, you can look for a pinned message in the `#card-scripting-101` channel that contains a download link to `ygofab-fonts.zip`.
+
+Download that file, unzip it anywhere, and keep in mind the `fonts` folder that was extracted.
+
+## Installing a pre-built release
+
+If you downloaded a [pre-built release](https://github.com/piface314/ygo-fabrica/releases), unzip it anywhere, and move that `fonts` folder to the YGOFabrica folder you just unzipped. You should now see `fonts` resting in the same directory as other files like `install`, `install.cmd`, `make.lua`, etc.
+
+On Linux, run the `install` script with sudo, and it will install YGOFabrica to `/usr/local/ygofab`. On Windows, run the `install.cmd` script, and it will install the program to `%LOCALAPPDATA%\YGOFarica`. If no errors show up, it's done!
+
+In both cases, you can tell the install script the location of your EDOPro game folder, so that YGOFabrica already gets configured correctly. Like this, depending on your system (Linux/Windows respectively):
+
+    $ sudo ./install /path/to/edopro/game/folder
+    > install.cmd C:\path\to\edopro\game\folder
+
+However, it's not mandatory to do that now: you can [[configure|Configurations]] it later.
+
+## Installing from source code
+
+After [[building|Build]] YGOFabrica, you already have a folder with the program. Move `fonts` to that folder. Open a terminal in that folder and run the following commands with or without their optional arguments:
+
+    $ luajit make.lua fonts
+    $ luajit make.lua config [game-path]
+    $ luajit make.lua install [install-path]
+
+> Note: on Linux, run the last command with `sudo`.
+
+`path-to-game-folder` is the path to an EDOPro game folder, so that YGOFabrica knows where to sync project files to. If this argument is not provided, you can [[configure|Configurations]] it later.
+
+`install-path` is where YGOFabrica should be installed. If this argument is not provided, YGOFabrica will be installed at `/usr/local/ygofab` on Linux, or at `%LOCALAPPDATA%\YGOFarica` on Windows.
+
+If no errors show up, it's done!
