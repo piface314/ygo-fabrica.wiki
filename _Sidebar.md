@@ -5,8 +5,6 @@
     - [[Linux Build]]
     - [[Windows Build]]
 - [[Install]]
-    - [[Linux Install]]
-    - [[Windows Install]]
 - [[Usage]]
     - [[Creating a project]]
     - [[Configurations]]
