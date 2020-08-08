@@ -41,7 +41,7 @@ That should be enough for now, but if you're interested, here's another helpful 
 
 ## Conventions
 
-In this usage guide, when part of a command is enclosed in angle brackets, <like-this>, that means it must be replace by some value (without the brackets), otherwise the command won't work. And when part of a command is enclosed in square brackets, [like-this], that means whatever is inside the brackets is optional. See the examples.
+In this usage guide, when part of a command is enclosed in angle brackets, `<like-this>`, that means it must be replace by some value (without the brackets), otherwise the command won't work. And when part of a command is enclosed in square brackets, `[like-this]`, that means whatever is inside the brackets is optional. See the examples.
 
 To create a new YGOFabrica project:
 ```
