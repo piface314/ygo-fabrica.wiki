@@ -1,6 +1,6 @@
 Configurações na YGOFabrica são uma forma de personalizar as funcionalidades de forma persistente. Ou seja, uma vez escrito o jeito como você pretende que uma funcionalidade se comporte, os comandos agirão de acordo. Isso é feito criando e editando um arquivo chamado `config.toml`.
 
-Apesar dessa sua extensão diferenciada, `.toml`, esse arquivo ainda é apenas um arquivo de texto, e portanto pode ser editado com qualquer editor de texto, como o bloco de notas do Windows ou o gedit. O que essa extensão significa é que o conteúdo desse arquivo é escrito em [TOML](https://github.com/toml-lang/toml), uma linguagem simples que lembra Lua em alguns aspectos, então deve ser intuitiva de usar. Você pode conferir sua descrição completa no link anterior, ou ler [[este breve guia|Editando TOML]] com o básico que você precisa saber.
+Apesar dessa sua extensão diferenciada, `.toml`, esse arquivo ainda é apenas um arquivo de texto, e portanto pode ser editado com qualquer editor de texto, como o bloco de notas do Windows ou o gedit. O que essa extensão significa é que o conteúdo desse arquivo é escrito em [TOML](https://toml.io/en/v1.0.0-rc.1), uma linguagem simples que lembra Lua em alguns aspectos, então deve ser intuitiva de usar. Você pode conferir sua descrição completa no link anterior, ou ler [[este breve guia|Editando TOML]] com o básico que você precisa saber.
 
 ## Escopos de Configuração
 
