@@ -1,0 +1,98 @@
+Configurações na YGOFabrica são uma forma de personalizar as funcionalidades de forma persistente. Ou seja, uma vez escrito o jeito como você pretende que uma funcionalidade se comporte, os comandos agirão de acordo. Isso é feito criando e editando um arquivo chamado `config.toml`.
+
+Apesar dessa sua extensão diferenciada, `.toml`, esse arquivo ainda é apenas um arquivo de texto, e portanto pode ser editado com qualquer editor de texto, como o bloco de notas do Windows ou o gedit. O que essa extensão significa é que o conteúdo desse arquivo é escrito em [TOML](https://github.com/toml-lang/toml), uma linguagem simples que lembra Lua em alguns aspectos, então deve ser intuitiva de usar. Você pode conferir sua descrição completa no link anterior, ou ler [[este breve guia|Editando TOML]] com o básico que você precisa saber.
+
+## Escopos de Configuração
+
+_"Certo, mas onde eu ponho esse arquivo `config.toml`?"_ Na verdade, assim que você [[cria um novo projeto|Criando um projeto]], a YGOFabrica coloca esse arquivo dentro da pasta do projeto. É aí que o `config.toml` deve ficar. Assim, o que você especificar ali será usado nos comandos executados naquele projeto. Essas são configurações **locais**, pois são válidas apenas em um projeto.
+
+Além disso, você pode especificar configurações válidas para todos os projetos, são as chamadas configurações **globais**. Ao instalar a YGOFabrica, um único `config.toml` é criado em um local específico do seu computador (veja a tabela abaixo). O que for escrito ali, se torna válido para todos os projetos, a menos que uma configuração local especifique a mesma coisa com valores diferentes, sobrepondo-se à global.
+
+| Sistema/Versão    | Caminho                            |
+| ----------------- | ---------------------------------- |
+| Linux (< v2.0.0)  | `~/ygofab/config.toml`             |
+| Linux (>= v2.0.0) | `~/.config/ygofab/config.toml`     |
+| Windows           | `%APPDATA%\YGOFabrica\config.toml` |
+
+## Tipos de Configuração
+
+Atualmente, você pode configurar `gamedir`s, `expansion`s e `picset`s. Cada um desses tipos de configuração segue o padrão:
+```toml
+[<tipo>.<id>]
+chave1 = 'valor'
+chave2 = "valor"
+# ... e por aí vai (esta linha com # é um comentário, aliás)
+```
+onde `<tipo>` corresponde a um dos tipos mencionados, `<id>` é um nome identificador para aquele grupo, e cada um dos pares chave-valor definem o grupo em si. Cada grupo de configuração aceita também uma chave chamada `default` (padrão), cujo valor pode ser `true` (verdadeiro), `false` (falso), ou omitido - o que é o mesmo que definir em `false`. Em geral, se um grupo de configuração é definido como padrão, ele será usado num comando relacionado caso nenhum outro grupo seja especificado.
+
+Não se preocupe, exemplos concretos serão mostrados a seguir.
+
+### `gamedir`
+
+Um `gamedir` descreve um _diretório_ onde o _jogo_ EDOPro está instalado, sendo usado para [[sincronizar|Sincronizando com o jogo]] seu projeto com o jogo. Esta provavelmente se tornará uma configuração global, já que o local de instalação do jogo provavelmente será o mesmo independente do projeto. Além do `default`, aqui entra apenas o par chave-valor `path`, que indica o caminho em si onde o jogo está.
+
+#### Exemplos
+```toml
+[gamedir.principal]
+path = '''/home/username/edopro'''
+default = true
+
+# Omitir `default` é o mesmo que definir para `false`
+[gamedir.teste]
+path = '''/home/username/Downloads/edopro-beta'''
+
+[gamedir.windows]
+path = '''C:\Users\UserName\EDOPro'''
+```
+
+### `expansion`
+Uma `expansion` descreve o nome de um arquivo `.cdb` e um conjunto de arquivos usado pelo comando [[ygofab make|Criando expansões]] para gerar esse arquivo `.cdb`. Além do `default`, aqui entra apenas o par chave-valor `recipe` (receita). A ideia da `recipe` é de ser uma lista de caminhos para arquivos - os colchetes denotam uma lista -, mas ela pode ser deixada vazia a princípio. Depois dê uma olhada no link previamente citado para entender o que essa `recipe` significa.
+
+#### Exemplos
+```toml
+[expansion.vazia]
+recipe = []
+
+[expansion.clear-en-us]
+recipe = ["clear.toml", "clear-en-us.toml"]
+default = true
+
+[expansion.clear-pt-br]
+recipe = ["clear.toml", "clear-pt-br.toml"]
+```
+
+### `picset`
+Um `picset` descreve como um conjunto de imagens de carta serão geradas pelo comando [[ygofab compose|Generando imagens de cartas]]. Por exemplo, você pode querer ter um picset para cartas menores usadas dentro do jogo, e também um outro picset HD pronto para impressão. Um picset aceita muitas opções além do `default`: `mode`, `size`, `ext`, `artsize`, `year`, `author`, `field`, `color-normal`, `color-effect`, `color-spell`, `color-trap`, `color-ritual`, `color-fusion`, `color-synchro`, `color-xyz` e `color-link`. `mode` é o único par obrigatório.
+
+Os significados dessas configurações são explicados em detalhe [[aqui|Opções do Composer]].
+
+#### Exemplos
+```toml
+[picset.normal]
+mode = 'proxy'
+size = '256x'
+ext = 'png'
+artsize = 'cover'
+default = true
+field = true
+
+[picset.hd]
+mode = 'proxy'
+year = 2020
+author = 'PIFACE'
+color-effect = '#ffffff'
+
+[picset.anime]
+mode = 'anime'
+```
+
+## Verificando configurações
+Depois de escrever suas configurações específicas, há um comando conveniente para checar que está tudo ok:
+***
+### Comando
+```
+$ ygofab config
+```
+Exibe todas as configurações válidas no diretório atual, agrupadas por escopo e tipo.
+***
+Perceba que esse comando - assim como todos os outros comandos da YGOFabrica - levam em conta o escopo das configurações. Logo, se você está executando-o dentro de um projeto, as _configurações locais_ tomarão precedência sobre as _configurações globais_. Com a informação desse comando, se torna fácil conferir se uma configuração global está sendo sobreposta por uma local, por exemplo.
