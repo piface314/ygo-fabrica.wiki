@@ -43,6 +43,6 @@ In order to build YGOFabrica for Windows, follow these steps:
 7. Extract anywhere and open VS terminal in that folder.
 8. Run:
 ```
-> luajit make.lua build
+> luajit make.lua build -d
 ```
 9. If no errors happened in any of these steps, you're done! Now, you should proceed to the [[installation instructions|Install]].
