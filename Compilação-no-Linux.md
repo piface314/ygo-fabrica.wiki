@@ -17,7 +17,7 @@ $ sudo make install
 ```
 $ sudo apt install zlib1g zlib1g-dev
 ```
-4. Instale o libvips. Isso pode ser feito [manualmente](https://github.com/libvips/libvips#building-libvips-from-a-source-tarball), mas provavelmente você consegue encontrá-lo no próprio gerenciador da sua distribuição Linux. Por exemplo, usando o `apt`:
+4. Instale o libvips. Isso pode ser feito [manualmente](https://github.com/libvips/libvips#install), mas provavelmente você consegue encontrá-lo no próprio gerenciador da sua distribuição Linux. Por exemplo, usando o `apt`:
 ```
 $ sudo apt install libvips libvips-dev libvips-tools
 ```
