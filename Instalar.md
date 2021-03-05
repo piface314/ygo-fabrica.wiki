@@ -25,8 +25,8 @@ No entanto, não é necessário fazer isso agora: você pode [[configurar|Config
 
 Depois de [[compilar|Compilar]] a YGOFabrica, você já tem uma pasta com os arquivos do programa. Mova a pasta `fonts` para dentro dessa pasta. Abra um terminal nessa pasta e execute os seguintes comandos, com ou sem seus argumentos opcionais:
 
-    $ luajit make.lua install [caminho-instalação]
-    $ luajit make.lua config [caminho-edopro]
+    $ luajit make.lua install [caminho-instalação] --locale pt
+    $ luajit make.lua config [caminho-edopro] --locale pt
 
 `caminho-instalação` é onde a YGOFabrica vai ser instalada. Se esse argumento não for dado, ela será instalada em `~/.local/ygofab` no Linux, ou em `%LOCALAPPDATA%\YGOFarica` no Windows.
 
