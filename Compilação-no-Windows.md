@@ -42,6 +42,6 @@ Para compilar a YGOFabrica para Windows, siga esses passos:
 7. Extraia onde quiser e abra o terminal do VS na pasta extraída.
 8. Execute:
 ```
-> luajit make.lua build
+> luajit make.lua build -d
 ```
 9. Se nenhum erro tiver ocorrido em algum dos passos, tudo certo! Agora, você deve prosseguir para as [[instruções de instalação|Instalar]].
