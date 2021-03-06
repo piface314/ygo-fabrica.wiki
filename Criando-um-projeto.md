@@ -2,7 +2,8 @@ O primeiro conceito que você vai conhecer na YGOFabrica é o de _projetos_. Um 
 
 No entanto, você não precisa criar essa estrutura na mão; a YGOFabrica possui um comando para isso, que é o `ygofab new`:
 ***
-### Comando
+<img src="https://raw.githubusercontent.com/piface314/ygo-fabrica/master/docs/logo-simple.png" align="left" width="80px">
+
 ```
 $ ygofab new <nome-do-projeto>
 ```
