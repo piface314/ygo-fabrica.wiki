@@ -41,14 +41,16 @@ That should be enough for now, but if you're interested, here's another helpful 
 
 ## Conventions
 
-In this usage guide, when part of a command is enclosed in angle brackets, `<like-this>`, that means it must be replace by some value (without the brackets), otherwise the command won't work. And when part of a command is enclosed in square brackets, `[like-this]`, that means whatever is inside the brackets is optional. See the examples.
+In this usage guide, when part of a command is enclosed in angle brackets, `<like-this>`, that means it must be replace by some value (without the brackets), otherwise the command won't work. And when part of a command is enclosed in square brackets, `[like-this]`, that means whatever is inside the brackets is optional. If some parts are separated with a `|`, it means that they are mutually exclusive, i.e., you have to choose which one to write. See the examples.
 
 To create a new YGOFabrica project:
-```
-$ ygofab new <project-name>
-```
+
+    $ ygofab new <project-name>
 
 If you type a folder path, the current directory is changed to that path, but if you don't type anything, it won't change:
-```
-$ cd [<folder-path>]
-```
+
+    $ cd [<folder-path>]
+
+To check YGOFabrica info or version:
+
+    $ ygofab [-v | --version]
