@@ -8,7 +8,10 @@ Boas-vindas à Wiki da YGOFabrica! YGOFabrica é uma ferramenta de linha de coma
 
 O nome do projeto vem da junção das iniciais de Yu-Gi-Oh! com a nossa palavra mesmo, _fábrica_. Bem brasileiro :green_heart:.
 
-Além disso, a geração automática das imagens das cartas só foi possível graças ao/à icycatelf, um(a) artista no DeviantArt que publicou seus [templates](https://www.deviantart.com/icycatelf/art/YGO-Series-10-Master-PSD-676448168) de cartas.
+Além disso, a geração automática das imagens das cartas só foi possível graças aos/às seguintes artistas:
+- [icycatelf](https://www.deviantart.com/icycatelf), com seus [templates](https://www.deviantart.com/icycatelf/art/YGO-Series-10-Master-PSD-676448168) de cartas.
+- [aaiki](https://www.deviantart.com/aaiki), com seus [ícones de atributo](https://www.deviantart.com/aaiki/art/Hi-Res-Yugioh-Attributes-836887394).
+
 ***
 **Quer experimentar a YGOFabrica agora?** Vá para as [[instruções de instalação|Instalar]]!
 
