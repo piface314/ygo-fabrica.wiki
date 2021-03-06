@@ -4,9 +4,9 @@ A YGOFabrica alguns arquivos de fontes para gerar as imagens das cartas. No enta
 
 Baixe esse arquivo, extraia onde quiser, e lembre-se da pasta `fonts` que foi extraída.
 
-## Instalando uma release pré-compilada
+## Instalando de uma release pré-compilada
 
-Se você baixou uma [release pré-compilada](https://github.com/piface314/ygo-fabrica/releases), extraia onde quiser, e mova aquela pasta `fonts` para a pasta da YGOFabrica que você acabou de extrair. Agora você já vai ver a pasta `fonts` no mesmo diretório que outros arquivos como `install`, `install.cmd`, `make.lua`, etc.
+Baixe uma [release pré-compilada](https://github.com/piface314/ygo-fabrica/releases) de acordo com seu sistema operacional (`.zip` é para Windows, `.tar.gz` para o Linux), extraia onde quiser, e mova aquela pasta `fonts` para a pasta da YGOFabrica que você acabou de extrair. Agora você já vai ver a pasta `fonts` no mesmo diretório que outros arquivos como `install`, `install.cmd`, `make.lua`, etc.
 
 No Linux, certifique-se de que você tem o [LuaJIT](http://luajit.org/install.html) e o [libvips](https://github.com/libvips/libvips#install) instalados e acessíveis no seu PATH como `luajit` e `vips`, respectivamente. Isso pode ser feito com facilidade através do seu gerenciador de pacotes de preferência, por exemplo, usando o `apt`: `$ sudo apt install luajit libvips libvips-dev libvips-tools`. Se eles não estiverem no seu gerenciador de pacotes, dê uma conferida nas instruções de instalação de cada um nos links anteriores. Depois disso, execute o script `./install`, ele vai instalar a YGOFabrica em `~/.local/ygofab`.
 
