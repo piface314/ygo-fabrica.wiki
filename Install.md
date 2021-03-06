@@ -4,9 +4,9 @@ YGOFabrica uses some font files to generate card pics from a card database. Howe
 
 Download that file, unzip it anywhere, and keep in mind the `fonts` folder that was extracted.
 
-## Installing a pre-built release
+## Installing from a pre-built release
 
-If you downloaded a [pre-built release](https://github.com/piface314/ygo-fabrica/releases), unzip it anywhere, and move that `fonts` folder to the YGOFabrica folder you just unzipped. You should now see `fonts` resting in the same directory as other files like `install`, `install.cmd`, `make.lua`, etc.
+Downloaded a [pre-built release](https://github.com/piface314/ygo-fabrica/releases) according to your operating system (`.zip` is meant for Windows, `.tar.gz` for Linux), unzip it anywhere, and move that `fonts` folder to the YGOFabrica folder you just unzipped. You should now see `fonts` resting in the same directory as other files like `install`, `install.cmd`, `make.lua`, etc.
 
 On Linux, make sure to have both [LuaJIT](http://luajit.org/install.html) and [libvips](https://github.com/libvips/libvips#install) installed and accessible on your PATH as `luajit` and `vips`, respectively. This can easily be done via your preferred package manager, e.g., using `apt`: `$ sudo apt install luajit libvips libvips-dev libvips-tools`. If they aren't present in your package manager, check their installation instructions in the previous links. Then run the `./install` script, it will install YGOFabrica to `~/.local/ygofab`.
 
