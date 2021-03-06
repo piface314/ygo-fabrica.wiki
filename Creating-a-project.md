@@ -2,7 +2,8 @@ The first concept you'll get to know with YGOFabrica is a _project_. A project i
 
 However, you don't have to create that folder structure on your own; YGOFabrica has a specific command for that, which is `ygofab new`:
 ***
-### Command
+<img src="https://raw.githubusercontent.com/piface314/ygo-fabrica/master/docs/logo-simple.png" align="left" width="80px">
+
 ```
 $ ygofab new <project-name>
 ```
