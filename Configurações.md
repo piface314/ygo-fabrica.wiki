@@ -8,15 +8,20 @@ _"Certo, mas onde eu ponho esse arquivo `config.toml`?"_ Na verdade, assim que v
 
 Além disso, você pode especificar configurações válidas para todos os projetos, são as chamadas configurações **globais**. Ao instalar a YGOFabrica, um único `config.toml` é criado em um local específico do seu computador (veja a tabela abaixo). O que for escrito ali, se torna válido para todos os projetos, a menos que uma configuração local especifique a mesma coisa com valores diferentes, sobrepondo-se à global.
 
-| Sistema/Versão    | Caminho                            |
-| ----------------- | ---------------------------------- |
-| Linux (< v2.0.0)  | `~/ygofab/config.toml`             |
-| Linux (>= v2.0.0) | `~/.config/ygofab/config.toml`     |
-| Windows           | `%APPDATA%\YGOFabrica\config.toml` |
+| Sistema/Versão   | Caminho                            |
+| ---------------- | ---------------------------------- |
+| Linux            | `~/.config/ygofab/config.toml`     |
+| Windows          | `%APPDATA%\YGOFabrica\config.toml` |
+| Linux (< v2.0.0) | `~/ygofab/config.toml`             |
 
 ## Tipos de Configuração
 
-Atualmente, você pode configurar `gamedir`s, `expansion`s e `picset`s. Cada um desses tipos de configuração segue o padrão:
+Existem configurações indivuais que ficam no topo do arquivo `config.toml`, e configurações "agrupadas". Das individuais, atualmente existe apenas a configuração de localização/idioma. Para mudar o idioma da interface do programa para, por exemplo, português, deve-se colocar a seguinte linha antes das configurações "agrupadas":
+```toml
+locale = 'pt'
+```
+
+Já dos "grupos" de configuração, você pode configurar `gamedir`s, `expansion`s e `picset`s. Cada um desses tipos de configuração segue o padrão:
 ```toml
 [<tipo>.<id>]
 chave1 = 'valor'
@@ -42,7 +47,7 @@ default = true
 path = '''/home/username/Downloads/edopro-beta'''
 
 [gamedir.windows]
-path = '''C:\Users\UserName\EDOPro'''
+path = '''C:\ProjectIgnis'''
 ```
 
 ### `expansion`
@@ -89,10 +94,11 @@ mode = 'anime'
 ## Verificando configurações
 Depois de escrever suas configurações específicas, há um comando conveniente para checar que está tudo ok:
 ***
-### Comando
+<img src="https://raw.githubusercontent.com/piface314/ygo-fabrica/master/docs/logo-simple.png" align="left" width="80px">
+
 ```
 $ ygofab config
 ```
 Exibe todas as configurações válidas no diretório atual, agrupadas por escopo e tipo.
 ***
-Perceba que esse comando - assim como todos os outros comandos da YGOFabrica - levam em conta o escopo das configurações. Logo, se você está executando-o dentro de um projeto, as _configurações locais_ tomarão precedência sobre as _configurações globais_. Com a informação desse comando, se torna fácil conferir se uma configuração global está sendo sobreposta por uma local, por exemplo.
+Perceba que esse comando - assim como todos os outros comandos da YGOFabrica - levam em conta o escopo das configurações. Ele vai te mostrar exatamente quais configurações são globais e quais são locais. No entanto, nos outros comandos, se você está executando-os dentro de um projeto, as _configurações locais_ tomarão precedência sobre as _configurações globais_. Com a informação deste comando, se torna fácil conferir se uma configuração global poderia estar sendo sobreposta por uma local, por exemplo.
