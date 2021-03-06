@@ -20,6 +20,7 @@ Existem configurações indivuais que ficam no topo do arquivo `config.toml`, e 
 ```toml
 locale = 'pt'
 ```
+Os idiomas oferecidos até então são apenas português (`pt`) e inglês (`en`).
 
 Já dos "grupos" de configuração, você pode configurar `gamedir`s, `expansion`s e `picset`s. Cada um desses tipos de configuração segue o padrão:
 ```toml
@@ -51,7 +52,7 @@ path = '''C:\ProjectIgnis'''
 ```
 
 ### `expansion`
-Uma `expansion` descreve o nome de um arquivo `.cdb` e um conjunto de arquivos usado pelo comando [[ygofab make|Criando expansões]] para gerar esse arquivo `.cdb`. Além do `default`, aqui entra apenas o par chave-valor `recipe` (receita). A ideia da `recipe` é de ser uma lista de caminhos para arquivos - os colchetes denotam uma lista -, mas ela pode ser deixada vazia a princípio. Depois dê uma olhada no link previamente citado para entender o que essa `recipe` significa.
+Uma `expansion` descreve o nome de um arquivo `.cdb` e um conjunto de arquivos usado pelo comando [[ygofab make|Criando expansões]] para gerar esse arquivo `.cdb`. Além do `default`, aqui entra uma configuração de idioma (`locale`) e o par chave-valor `recipe` (receita). A ideia da `recipe` é de ser uma lista de caminhos para arquivos - os colchetes denotam uma lista -, mas ela pode ser deixada vazia a princípio. Depois dê uma olhada no link previamente citado para entender o que essa `recipe` significa.
 
 #### Exemplos
 ```toml
@@ -60,14 +61,16 @@ recipe = []
 
 [expansion.clear-en-us]
 recipe = ["clear.toml", "clear-en-us.toml"]
+locale = 'en'
 default = true
 
 [expansion.clear-pt-br]
 recipe = ["clear.toml", "clear-pt-br.toml"]
+locale = 'pt'
 ```
 
 ### `picset`
-Um `picset` descreve como um conjunto de imagens de carta serão geradas pelo comando [[ygofab compose|Generando imagens de cartas]]. Por exemplo, você pode querer ter um picset para cartas menores usadas dentro do jogo, e também um outro picset HD pronto para impressão. Um picset aceita muitas opções além do `default`: `mode`, `size`, `ext`, `artsize`, `year`, `author`, `field`, `color-normal`, `color-effect`, `color-spell`, `color-trap`, `color-ritual`, `color-fusion`, `color-synchro`, `color-xyz` e `color-link`. `mode` é o único par obrigatório.
+Um `picset` descreve como um conjunto de imagens de carta serão geradas pelo comando [[ygofab compose|Generando imagens de cartas]]. Por exemplo, você pode querer ter um picset para cartas menores usadas dentro do jogo, e também um outro picset HD pronto para impressão. Um picset aceita muitas opções além do `default`: `mode`, `locale`, `size`, `ext`, `artsize`, `year`, `author`, `field`, `color-normal`, `color-effect`, `color-spell`, `color-trap`, `color-ritual`, `color-fusion`, `color-synchro`, `color-xyz` e `color-link`. `mode` é o único par obrigatório.
 
 Os significados dessas configurações são explicados em detalhe [[aqui|Opções do Composer]].
 
@@ -80,8 +83,10 @@ ext = 'png'
 artsize = 'cover'
 default = true
 field = true
+locale = 'en'
 
 [picset.hd]
+locale = 'pt'
 mode = 'proxy'
 year = 2020
 author = 'PIFACE'
@@ -89,6 +94,7 @@ color-effect = '#ffffff'
 
 [picset.anime]
 mode = 'anime'
+locale = 'pt'
 ```
 
 ## Verificando configurações
