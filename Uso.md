@@ -42,14 +42,16 @@ Isso deve ser suficiente por hora, mas se você estiver interessado, aqui tem um
 
 ## Convenções
 
-Neste guia de uso, quando parte de um comando estiver envolvida em sinais de "maior que" e "menor que", `<assim>`, significa que isso deve ser substituído por algum valor (sem os `<>`), do contrário o comando não vai funcionar. E quando parte do comando estiver envolvida em colchetes, `[assim]`, significa que essa parte é opcional. Veja os exemplos.
+Neste guia de uso, quando parte de um comando estiver envolvida em sinais de "maior que" e "menor que", `<assim>`, significa que isso deve ser substituído por algum valor (sem os `<>`), do contrário o comando não vai funcionar. E quando parte do comando estiver envolvida em colchetes, `[assim]`, significa que essa parte é opcional. Se algumas partes estiverem separadas por um `|`, significa que são mutuamente excludentes, ou seja, você deve escolher qual delas escrever. Veja os exemplos.
 
 Para criar um novo projeto da YGOFabrica:
-```
-$ ygofab new <nome-do-projeto>
-```
+
+    $ ygofab new <nome-do-projeto>
 
 Se você digitar o caminho de uma pasta, o diretório atual é mudado para essa pasta, mas se você não digitar nada, nada muda:
-```
-$ cd [<caminho-para-pasta>]
-```
+
+   $ cd [<caminho-para-pasta>]
+
+Para conferir informações ou a versão da YGOFabrica:
+
+    $ ygofab [-v | --version]
