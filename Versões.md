@@ -4,7 +4,7 @@ YGOFabrica adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR/spe
 
 | Número da Versão | Nome da Versão  | Data de Lançamento |
 | -------------- | --------------- | ------------ |
-| [2.0.0]        | Barian Babélico | 2021-03-07   |
+| [2.0.0]        | Barian Babélico | 2021-03-12   |
 | [1.0.2]        |                 | 2020-06-23   |
 | [1.0.1]        |                 | 2020-05-08   | 
 | [1.0.0]        | Artefato Astral | 2020-02-12   |
