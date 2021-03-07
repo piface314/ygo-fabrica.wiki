@@ -1,25 +1,25 @@
-Como visto na página anterior, usando TOML, podemos definir cartas de um jeito que a YGOFabrica entende. Esse foi o exemplo de carta que foi dado:
+As seen on the previous page, by using TOML, we can define cards in a way that YGOFabrica understands. This was the example of card that was given:
 
 ```toml
 [[card]]
 id = 102345678
-name = "Fabrick Operário"
+name = "Fabrick Worker"
 type = "monster effect pendulum"
 ```
-Vamos entender o que está acontecendo aqui. É importante dizer que estamos definindo uma carta (`card`), porque podemos definir outros tipos de dados, como contadores e _archetypes_, mas vamos ver isso nas próximas páginas. Então, a primeira coisa que você deve fazer para definir uma carta é informar que as próximas linhas pertencem a uma carta específica. No exemplo dado, escolhemos deliberadamente não dar a essa carta um nome identificador. Se você se lembrar das regras do TOML para definir chaves, você sabe que escrever `[[card]]` denota uma `card` dentre várias outras. Você poderia, ao invés disso, dar a ela uma chave com nome:
+Let's understand what's going on here. It's important to say that we're defining a `card`, because we can define other kinds of data, like archetypes and counters, but we'll see that in the next pages. So, the first thing you have to do to define a card is to specify that the next lines belong to a specific card. In the previous example, we're choosing not to give that card an identifying name. If you remember TOML rules to specify keys, you know that writing ``[[card]]`` denotes that what we're defining is just a `card` out of many others. You could, instead, give it a named key:
 
 ```toml
-[card.operario]
+[card.worker]
 id = 102345678
-name = "Fabrick Operário"
+name = "Fabrick Worker"
 type = "monster effect pendulum"
 ```
-atualmente não há motivos para fazer isso. Numa versão futura da YGOFabrica, essa chave nomeada pode ser útil em funcionalidades que estão por vir. Por enquanto, vamos usar apenas `[[card]]` sempre que quisermos definir uma nova carta. Então, se quisermos adicionr mais um monstro aqui, o arquivo ficaria assim:
+Currently there is no reason to do that. In a future release of YGOFabrica, this named key might be useful for upcoming features. For now, let's just use `[[card]]` every time we want to define a new one. If we want to add another monster here, our file would become:
 
 ```toml
 [[card]]
 id = 102345678
-name = "Fabrick Operário"
+name = "Fabrick Worker"
 type = "monster effect pendulum"
 
 [[card]]
@@ -27,11 +27,11 @@ id = 102345679
 name = "Fabrick Designer"
 type = "monster effect pendulum"
 ```
-Isso não os representa totalmente, no entanto. Ainda temos que definir seu ATK, DEF, nível, atributo, etc. Vamos fazer isso agora, e usando efeitos 100% não balanceados. Os pares chave-valor são bem intuitivos, e perceba que a ordem aqui não faz diferença nenhuma:
+This doesn't fully represent them, though. We still have to define their ATK, DEF, level, attribute, etc. So let's do this now, and using 100% unbalanced effects as well. The key-value pairs are meant to be intuitive, and notice that order here doesn't matter at all:
 ```toml
 [[card]]
 id = 102345678
-name = "Fabrick Operário"
+name = "Fabrick Worker"
 attribute = "earth"
 race = "warrior"
 type = "monster effect pendulum"
@@ -40,9 +40,9 @@ def = 600
 level = 3
 pendulum-scale = 8
 pendulum-effect = '''
-Se este card for destruído: Destrua todos os monstros que seu oponente controla.'''
+If this card is destroyed: Destroy all monsters your opponent controls.'''
 effect = '''
-Uma vez por turno: Você pode comprar 1 card.'''
+Once per turn: You can draw 1 card.'''
 
 [[card]]
 id = 102345679
@@ -55,62 +55,62 @@ pendulum-scale = 1
 atk = 1200
 def = 2400
 pendulum-effect = '''
-Se este card for destruído: Destrua todos as Magias e Armadilhas que seu oponente controla.'''
+If this card is destroyed: Destroy all Spell/Trap Cards your opponent controls.'''
 effect = '''
-Uma vez por turno: Você pode Invocar por Invocação-Especial 1 monstro do seu Cemitério.'''
+Once per turn: You can Special Summon 1 monster from your GY.'''
 ```
-Lembre-se que TOML aceita diferentes formas de denotar strings. Quase sempre, usar `""` ou `''` para isso vai funcionar. Nos efeitos, que podem ser separados em múltiplas linhas, é recomandado usar `''''''`, pois todos os caracteres dentro desses "apóstrofos triplos" serão interpretados de forma literal, te dando liberdade de sair digitando o que quiser.
+Remember that TOML accepts different ways to denote strings. Most of the time, using `""` or `''` to denote strings will work. In card effects, which can span multiple lines, it is recommended to use `''''''`, since it will interpret every character inside these triple apostrophes as literal characters, giving you freedom to type away.
 
-Enfim, parece quase pronto agora. Se você rodar `ygofab make` após salvar o arquivo, no entanto, e conferir o arquivo `.cdb`, você verá que a coluna `setcode` está com valor `0`. Mas nós queremos que essas cartas sejam membros do _archetype_ "Fabrick". Bem, poderíamos escolher um valor de setcode pro _archetype_ e simplesmente adicionar a linha a seguir:
+Anyway, it looks almost done now. If you run `ygofab make` after this, though, and check the `.cdb` file, you'll see that the column `setcode` is `0`. But we want these cards to be members of the "Fabrick" archetype. Well, you could add the following line with an arbitrary value:
 ```toml
 setcode = 0xf00
 ```
-mas ao fazer isso, você teria que escrever esse mesmo código numérico aleatório em todas as cartas. Isso não é muito significativo, tampouco prático, e se algum dia você precisar mudar esse código, você teria que editar o valor em todas as cartas. Para lidar com isso, confira a próxima página.
+on both cards, but by doing so, you would have to write this same random numeric code on every card. This isn't very meaningful, and if one day you had to change that code, you'd have to edit this value on all your cards. To overcome that, check the next page.
 
-## Dados das cartas
-Esta é uma descrição de todos os possíveis pares chave-valor que podem aparecer num `card`. Quase sempre nem todos serão utilizados.
+## Card data
+This is a description of each possible key-value pair that can appear on each `card`. Most of the times not all of them are going to be used.
 
-A tabela a seguir mostra o nome de cada chave, o(s) tipo(s) de valor esperado(s) (separados por vírgula, se mais de um for permitido), e a tabela/coluna do `.cdb` para as quais esse valor é transformado.
-| Chave | Tipo do valor | Transforma em | Significado |
-| ----- | ------------- | ------------- | ----------- |
-| `id` | Numérico | `id` (todas as tabelas) | ID da carta. |
-| `ot` | StringCombinada | `datas.ot` | Categoria de limite (OCG, TCG, Anime, Custom, etc.) |
-| `alias` | Numérico | `datas.alias` | Sinônimo dessa carta, como no caso de artes alternativas |
-| `setcode` | Numérico | `datas.setcode` | Código de _archetype_ |
-| `set` | StringCombinada* | `datas.setcode` | Código(s) de _archetype_ |
-| `type` | StringCombinada | `datas.type` | Tipo de carta (Monstro, Magia, Armadilha, etc.) |
-| `atk` | NuméricoI | `datas.atk` | ATK de monstro |
-| `def` | NuméricoI | `datas.def` | DEF de monstro |
-| `link-arrows` | StringCombinada | `datas.def` | Setas/Links dos Monstros Link |
-| `level` | Numérico | `datas.level` | Nível de monstro |
-| `rank` | Numérico | `datas.level` | Rank dos Monstros Xyz |
-| `pendulum-scale` | Numérico, Numérico[] | `datas.level` | Escalas de Pêndulo dos Monstros Pêndulo |
-| `pendulum-scales` | Numérico, Numérico[] | `datas.level` | (Mesma coisa que o anterior, por conveniência) |
-| `link-rating` | Numérico | `datas.level` | Valor Link dos Monstros Link |
-| `race` | StringCombinada | `datas.race` | Tipo do Monstro (Guerreiro, Mago,  etc.) |
-| `attribute` | StringCombinada | `datas.attribute` | Atributo do monstro |
-| `category` | StringCombinada | `datas.category` | Categoria de efeito, para busca no menu do deck |
-| `name` | Texto | `texts.name` | Nome da carta |
-| `effect` | Texto | `texts.desc` | Efeito da carta, genericamente |
-| `flavor-text` | Texto | `texts.desc` | Texto de história dos Monstros Normais |
-| `pendulum-effect` | Texto | `texts.desc` | Efeito de Pêndulo dos Monstros Pêndulo |
-| `strings` | Texto[] | `texts.str1`, ..., `texts.str16` | Strings in-game para os efeitos |
-| `holo` | Booleano | `custom.holo` | Se a carta deve conter o selo/holograma ou não |
-| `setnumber` | Texto | `custom.setnumber` | Número da carta (ex.: ABCD-PT012) |
-| `year` | Numérico | `custom.year` | Parte do aviso de copyright (ano) |
-| `author` | Texto | `custom.author` | Parte do aviso de copyright (autor) |
+The following table shows the name of each key, the kind of value expected (separated by comma, if more than one is accepted), and the `.cdb` table and column into which that value is turned.
+| Key | Value type | Turns into | Meaning |
+| --- | ---------- | ---------- | ------- |
+| `id` | Numeric | `id` (every table) | Card id. |
+| `ot` | CombinedString | `datas.ot` | Limit category (OCG, TCG, Anime, Custom, etc.) |
+| `alias` | Numeric | `datas.alias` | Alias for this card, as in alternative artworks |
+| `setcode` | Numeric | `datas.setcode` | Archetype code |
+| `set` | CombinedString* | `datas.setcode` | Archetype code(s) |
+| `type` | CombinedString | `datas.type` | Card type (Monster, Spell, Trap, etc.) |
+| `atk` | NumericQ | `datas.atk` | Monster ATK |
+| `def` | NumericQ | `datas.def` | Monster DEF |
+| `link-arrows` | CombinedString | `datas.def` | Link Arrows for Link Monsters |
+| `level` | Numeric | `datas.level` | Monster Level |
+| `rank` | Numeric | `datas.level` | Rank for Xyz Monsters |
+| `pendulum-scale` | Numeric, Numeric[] | `datas.level` | Pendulum Scale for Pendulum Monsters |
+| `pendulum-scales` | Numeric, Numeric[] | `datas.level` | (Just the same as above, for convenience) |
+| `link-rating` | Numeric | `datas.level` | Link Rating for Link Monsters |
+| `race` | CombinedString | `datas.race` | Monster Type (Warrior, Spellcaster, etc.) |
+| `attribute` | CombinedString | `datas.attribute` | Monster Attribute |
+| `category` | CombinedString | `datas.category` | Effect category, for deck edit search |
+| `name` | Text | `texts.name` | Card name |
+| `effect` | Text | `texts.desc` | Generic card effect |
+| `flavor-text` | Text | `texts.desc` | Flavor text for Normal Monsters |
+| `pendulum-effect` | Text | `texts.desc` | Pendulum Effect for Pendulum Monsters |
+| `strings` | Text[] | `texts.str1`, ..., `texts.str16` | Strings for in-game effects |
+| `holo` | Boolean | `custom.holo` | If card should have a hologram or not |
+| `setnumber` | Text | `custom.setnumber` | Card set number (like ABCD-EN012) |
+| `year` | Numeric | `custom.year` | Part of the copyright notice |
+| `author` | Text | `custom.author` | Part of the copyright notice |
 
 ### Values
 This is what each of these "expected kinds of values" mean:
-- Numérico: directly a number (e.g. `123`, `0xdead`), or a string that can be converted to a number (e.g. `"112"`, `"0xdead"`).
-- NuméricoI: the same as above, but it also accepts a string with a **q**uestion mark - `"?"`. That's why ATK and DEF are NuméricoI.
-- StringCombinada: a string containing groups of words separated by spaces, which can be combined together to make up a single meaning. E.g. "monster type effect xyz pendulum", in the context of card type, will represent an Xyz Pendulum Effect Monster. Order and letter case doesn't matter. In contexts where these words compound (as in `race`, with Beast-Warrior or Winged Beast), you can use hyphens or underlines, or just type the words together (like `"beast-warrior winged_beast"` or `"beastwarrior winged-beast"`, it's up to you). Also, you can specify the numeric code directly, if you want (* except for `set`).
-- Texto: a string with no special meaning.
-- Booleano: just a boolean.
+- Numeric: directly a number (e.g. `123`, `0xdead`), or a string that can be converted to a number (e.g. `"112"`, `"0xdead"`).
+- NumericQ: the same as above, but it also accepts a string with a **q**uestion mark - `"?"`. That's why ATK and DEF are NumericQ.
+- CombinedString: a string containing groups of words separated by spaces, which can be combined together to make up a single meaning. E.g. "monster type effect xyz pendulum", in the context of card type, will represent an Xyz Pendulum Effect Monster. Order and letter case doesn't matter. In contexts where these words compound (as in `race`, with Beast-Warrior or Winged Beast), you can use hyphens or underlines, or just type the words together (like `"beast-warrior winged_beast"` or `"beastwarrior winged-beast"`, it's up to you). Also, you can specify the numeric code directly, if you want (* except for `set`).
+- Text: a string with no special meaning.
+- Boolean: just a boolean.
 - Types with []: an array of that type. E.g., in `pendulum-scale`, nothing prevents you from choosing different values for each side of the Scales, just type `pendulum-scale = [1, 8]`, for example.
 
-#### Valores das StringCombinadas
-The words accepted by the fields of StringCombinadas are predetermined. For `attribute`, `race`, `type`, `link-arrows`, `ot` and `category`, check the [`codes.lua`](https://github.com/piface314/ygo-fabrica/blob/master/lib/codes.lua) file, and you'll see each possible value. They are not localized, so they must be specified in English. As for `set`, that depends on the `set`s you define for the expansion. More information about that in the next page.
+#### Values for CombinedStrings
+The words accepted by the fields of CombinedStrings are predetermined. For `attribute`, `race`, `type`, `link-arrows`, `ot` and `category`, check the [`codes.lua`](https://github.com/piface314/ygo-fabrica/blob/master/lib/codes.lua) file, and you'll see each possible value. They are not localized, so they must be specified in English. As for `set`, that depends on the `set`s you define for the expansion. More information about that in the next page.
 
 ### `custom` table
 You might have noticed that there are four additional columns in a table called `custom`. That table serves for the sole purpose of customizing your card proxies [[generated|Generating card images]] by `ygofab compose` or `ygopic`. It doesn't affect the game at all.
