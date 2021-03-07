@@ -31,7 +31,7 @@
          - [[Criando cartas]]
          - [[Criando macros]]
          - [[Criando strings]]
-    - [[Generando imagens de cartas]]
+    - [[Gerando imagens de cartas]]
          - [[Opções do Composer]]
     - [[Sincronizando com o jogo]]
     - [[Exportando projetos]]
