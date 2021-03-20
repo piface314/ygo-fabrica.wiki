@@ -50,7 +50,7 @@ Para criar um novo projeto da YGOFabrica:
 
 Se você digitar o caminho de uma pasta, o diretório atual é mudado para essa pasta, mas se você não digitar nada, nada muda:
 
-   $ cd [<caminho-para-pasta>]
+    $ cd [<caminho-para-pasta>]
 
 Para conferir informações ou a versão da YGOFabrica:
 
