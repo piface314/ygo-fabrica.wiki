@@ -14,7 +14,8 @@ On Windows, run the `install.cmd` script (you can just double click it), and it 
 
 In both cases, you can tell the install script the location of your EDOPro game folder, so that YGOFabrica already gets configured correctly. Like this, depending on your system (Linux/Windows respectively):
 
-    > install.cmd C:\path\to\edopro\game\folder
+    $ ./install /path/to/edopro/game/folder
+    > install C:\path\to\edopro\game\folder
 
 However, it's not mandatory to do that now: you can [[configure|Configurations]] it later.
 
