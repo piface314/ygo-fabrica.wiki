@@ -10,14 +10,12 @@ Baixe uma [release pré-compilada](https://github.com/piface314/ygo-fabrica/rele
 
 No Linux, certifique-se de que você tem o [LuaJIT](http://luajit.org/install.html) e o [libvips](https://github.com/libvips/libvips#install) instalados e acessíveis no seu PATH como `luajit` e `vips`, respectivamente. Isso pode ser feito com facilidade através do seu gerenciador de pacotes de preferência, por exemplo, usando o `apt`: `$ sudo apt install luajit libvips libvips-dev libvips-tools`. Se eles não estiverem no seu gerenciador de pacotes, dê uma conferida nas instruções de instalação de cada um nos links anteriores. Depois disso, execute o script `./install`, ele vai instalar a YGOFabrica em `~/.local/ygofab`.
 
-On Windows, run the `install.cmd` script (you can just double click it), and it will install the program to `%LOCALAPPDATA%\YGOFarica`. If no errors show up, it's done!
-
 No Windows, execute o script `install.cmd` (você pode apenas dar dois cliques), e ele vai instalar o programa na pasta `%LOCALAPPDATA%\YGOFarica`. Se não surgir nenhum erro, está pronto!
 
 Em ambos os casos, você pode dizer ao instalador o local do seu EDOPro, para que a YGOFabrica já fique configurada corretamente para encontrar o jogo. Faça assim, de acordo com seu sistema (Linux/Windows, respectivamente):
 
     $ ./install /caminho/para/pasta/do/edopro
-    > install.cmd C:\caminho\para\pasta\do\edopro
+    > install C:\caminho\para\pasta\do\edopro
 
 No entanto, não é necessário fazer isso agora: você pode [[configurar|Configurações]] mais tarde.
 
