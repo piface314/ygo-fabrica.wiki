@@ -31,9 +31,9 @@ Esta funcionalidade é um pouco diferente das outras, pois pode operar fora de u
 ***
 <img src="https://raw.githubusercontent.com/piface314/ygo-fabrica/master/docs/logo-simple.png" align="left" width="80px">
 
-    $ ygopic ygopic <modo> <pasta-artes> <database> <pasta-saída> [opções]
+    $ ygopic ygopic <modo> <pasta-artes> <database> <pasta-saída> [-v | --version] [--verbose] [--help] [opções]
 Lê um arquivo de `database` de cartas e imagens na `pasta-artes`, e gera imagens de carta de acordo com o `modo` e as `opções` definidas, colocando-as na `pasta-saída`.
 
 ***
 
-Novamente, uma lista completa de todas as opções e seus significados é mostrada na próxima página, já que elas são as mesmas que as configurações do `picset`. Veja que a configurção `mode`, obrigatória no `picset`, é um parâmetro obrigatório nesse comando.
+`--verbose` tem o mesmo efeito que em `ygofab compose`, `--help` mostra uma mensagem explicando cada opção. Novamente, uma lista completa de todas as opções e seus significados é mostrada na próxima página, já que elas são as mesmas que as configurações do `picset`. Veja que a configurção `mode`, obrigatória no `picset`, é um parâmetro obrigatório nesse comando.
