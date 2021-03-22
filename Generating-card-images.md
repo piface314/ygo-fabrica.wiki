@@ -32,9 +32,9 @@ This feature is a little different from the others, though, for its ability to w
 ***
 <img src="https://raw.githubusercontent.com/piface314/ygo-fabrica/master/docs/logo-simple.png" align="left" width="80px">
 
-    $ ygopic <mode> <art-folder> <card-database> <output-folder> [options]
+    $ ygopic <mode> <art-folder> <card-database> <output-folder> [-v | --version] [--verbose] [--help] [options]
 Reads a `card-database` file and image files in the `art-folder`, and generates card pics according to the configured `mode` and `options`, placing them in the `output-folder`.
 
 ***
 
-Once again, a complete list of all the options and their meanings is provided in the next page, since they are the same as the `picset` configurations. Notice that the `mode` configuration, which is mandatory for `picset`s is a mandatory argument in this command.
+`--verbose` has the same effect as in `ygofab compose`, `--help` displays a message explaining each option. Once again, a complete list of all the options and their meanings is provided in the next page, since they are the same as the `picset` configurations. Notice that the `mode` configuration, which is mandatory for `picset`s is a mandatory argument in this command.
