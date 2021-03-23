@@ -8,11 +8,10 @@ _"Certo, mas onde eu ponho esse arquivo `config.toml`?"_ Na verdade, assim que v
 
 Além disso, você pode especificar configurações válidas para todos os projetos, são as chamadas configurações **globais**. Ao instalar a YGOFabrica, um único `config.toml` é criado em um local específico do seu computador (veja a tabela abaixo). O que for escrito ali, se torna válido para todos os projetos, a menos que uma configuração local especifique a mesma coisa com valores diferentes, sobrepondo-se à global.
 
-| Sistema/Versão   | Caminho                            |
-| ---------------- | ---------------------------------- |
-| Linux            | `~/.config/ygofab/config.toml`     |
-| Windows          | `%APPDATA%\YGOFabrica\config.toml` |
-| Linux (< v2.0.0) | `~/ygofab/config.toml`             |
+| Sistema   | Caminho para a pasta de configurações |
+| --------- | ------------------------------------- |
+| Linux     | `~/.config/ygofab/config.toml`        |
+| Windows   | `%APPDATA%\YGOFabrica\config.toml`    |
 
 ## Tipos de Configuração
 
@@ -20,7 +19,7 @@ Existem configurações indivuais que ficam no topo do arquivo `config.toml`, e 
 ```toml
 locale = 'pt'
 ```
-Os idiomas oferecidos até então são apenas português (`pt`) e inglês (`en`).
+Os idiomas oferecidos até então são apenas português (`pt`) e inglês (`en`). No entanto, você pode adicionar idiomas também, se você criar uma pasta chamada `locale` dentro da já mencionada pasta de configurações, e colocar um arquivo `.lua` adequado nela. Copie [este arquivo](https://github.com/piface314/ygo-fabrica/blob/master/locale/pt.lua) e troque seus valores pelo texto no idioma de sua preferência. Se você fizer isso, seria de grande ajuda se você postasse esse novo arquivo aqui nos [issues](https://github.com/piface314/ygo-fabrica/issues), para que ele pudesse ser incluído em futuras versões e disponibilizado para os demais usuários ;)
 
 Já dos "grupos" de configuração, você pode configurar `gamedir`s, `expansion`s e `picset`s. Cada um desses tipos de configuração segue o padrão:
 ```toml
