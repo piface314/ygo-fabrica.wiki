@@ -6,20 +6,19 @@ Despite this different extension, `.toml`, it's still just a text file, and ther
 
 _"Okay, but where do I put that `config.toml` file?"_ Actually as soon as you [[create a new project|Creating a project]], YGOFabrica places that file inside your project folder. That is where `config.toml` must be. By doing so, whatever you specify in that file, will be used by commands run in that project. Those are **local** configurations, because they are valid only inside a project.
 
-Also, you can specify configurations that are valid for every project, called **global** configurations. When you install YGOFabrica, a single `config.toml` file is created in a specific place in your computer (see table below). Whatever is written there, becomes valid for every project, unless a local configuration specifies the same configuration with other values, overriding the global one.
+Also, you can specify configurations that are valid for every project, called **global** configurations. When you install YGOFabrica, a single `config.toml` file is created in a specific folder in your computer (see table below). Whatever is written there, becomes valid for every project, unless a local configuration specifies the same configuration with other values, overriding the global one.
 
-| System/Version   | Path                               |
-| ---------------- | ---------------------------------- |
-| Linux            | `~/.config/ygofab/config.toml`     |
-| Windows          | `%APPDATA%\YGOFabrica\config.toml` |
-| Linux (< v2.0.0) | `~/ygofab/config.toml`             |
+| System   | Path to config folder   |
+| -------- | ----------------------- |
+| Linux    | `~/.config/ygofab/`     |
+| Windows  | `%APPDATA%\YGOFabrica\` |
 
 ## Configuration Types
 There are individual configurations that are placed on the top of the `config.toml` file, and "grouped" configurations. Currently, there is only one individual configurations, to set the locale for the program interface. If you want to set the locale to English, for example, you should type the following line before any "grouped" configuration:
 ```toml
 locale = 'en'
 ```
-Currently supported languages are only English (`en`) and Portuguese (`pt`).
+Currently supported languages are only English (`en`) and Portuguese (`pt`). However, you can add custom locales too, if you create a `locale` folder inside the previously mentioned configuration folder, and place an adequate `.lua` file there. Copy [this file](https://github.com/piface314/ygo-fabrica/blob/master/locale/en.lua) and replace its values with text in your preferred language. If you do so, it is appreciated if you share this new file here on [issues](https://github.com/piface314/ygo-fabrica/issues), so it can be added in a later version and provided to other users ;)
 
 And as for the "grouped" ones, you can configure `gamedir`s, `expansion`s and `picset`s. Each of those consists of the following pattern:
 ```toml
