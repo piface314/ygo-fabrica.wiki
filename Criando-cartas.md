@@ -113,4 +113,4 @@ Isso é o que cada um desses "tipos esperados de valores" significam:
 As palavras aceitas nos campos de StringCombinadas são predefinidas. Em `attribute`, `race`, `type`, `link-arrows`, `ot` e `category`, confira o arquivo [`codes.lua`](https://github.com/piface314/ygo-fabrica/blob/master/lib/codes.lua), e você verá cada um dos possíveis valores. Por se tratarem de identificadores, eles não são traduzidos, você deve especificá-los em inglês mesmo. Quanto ao `set`, isso vai depender dos `set`s (_archetypes_) que você definir. Mais informação sobre isso se encontra na próxima página.
 
 ### Tabela `custom`
-Você deve ter percebido que há quatro colunas adicionais numa tabela chamada `custom`. Essa tabela serve unicamente para customizar mais suas [[imagens de carta geradas|Gerando imagens de carta]] com `ygofab compose` ou `ygopic`. Ela não afeta o jogo de forma alguma.
+Você deve ter percebido que há quatro colunas adicionais numa tabela chamada `custom`. Essa tabela serve unicamente para customizar mais suas [[imagens de carta geradas|Gerando imagens de cartas]] com `ygofab compose` ou `ygopic`. Ela não afeta o jogo de forma alguma.
