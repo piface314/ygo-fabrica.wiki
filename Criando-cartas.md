@@ -100,7 +100,7 @@ A tabela a seguir mostra o nome de cada chave, o(s) tipo(s) de valor esperado(s)
 | `year` | Numérico | `custom.year` | Parte do aviso de copyright (ano) |
 | `author` | Texto | `custom.author` | Parte do aviso de copyright (autor) |
 
-### Values
+### Valores
 Isso é o que cada um desses "tipos esperados de valores" significam:
 - Numérico: diretamente um número (ex.: `123`, `0xdead`), ou uma string que possa ser convertida em número (ex:. `"112"`, `"0xdead"`).
 - NuméricoI: o mesmo que o anterior, mas também aceita uma string com um ponto de **i**nterrogação - `"?"`. Por isso ATK e DEF são NuméricoI.
