@@ -27,9 +27,7 @@ key1 = 'value'
 key2 = "value"
 # ... and so on (this line with # is a comment, by the way)
 ```
-where `<type>` is one of the previously mentioned configuration types, `<id>` is an identifying name for that group, and each key-value pair defines the group itself. Also, every configuration group accepts a key called `default`, whose value could be `true`, `false`, or omitted altogether (which is the same as setting to `false`). In general, if a configuration group is set as default, it will be used in a related command if no group is specified.
-
-Don't worry, concrete examples will be shown below.
+where `<type>` is one of the previously mentioned configuration types, `<id>` is an identifying name for that group, and each key-value pair defines the group itself. Also, every configuration group accepts a key called `default`, whose value could be `true`, `false`, or omitted altogether (which is the same as setting to `false`). In general, if a configuration group is set as default, it will be used in a related command if no group is specified. Concrete examples are shown below.
 
 ### `gamedir`
 
